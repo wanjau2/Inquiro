@@ -1,0 +1,213 @@
+.footer {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  padding: var(--spacing-16) 0 var(--spacing-8);
+  margin-top: auto;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-8);
+}
+
+@media (min-width: 640px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 2fr 1fr 1fr 1fr 2fr;
+  }
+}
+
+/* Brand */
+.footer-brand {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 1024px) {
+  .footer-brand {
+    grid-column: auto;
+  }
+}
+
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  margin-bottom: var(--spacing-4);
+}
+
+.footer-logo-text {
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--color-white);
+  line-height: 1;
+}
+
+.footer-logo-tagline {
+  font-size: var(--text-xs);
+  color: var(--color-gold);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.footer-description {
+  font-size: var(--text-sm);
+  color: var(--color-gray-300);
+  line-height: 1.7;
+  margin-bottom: var(--spacing-4);
+  max-width: 280px;
+}
+
+.footer-social {
+  display: flex;
+  gap: var(--spacing-3);
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--color-white);
+  transition: all var(--transition-fast);
+}
+
+.footer-social a:hover {
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+}
+
+/* Columns */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-heading {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: var(--spacing-4);
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.footer-links a {
+  font-size: var(--text-sm);
+  color: var(--color-gray-300);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.footer-links a:hover {
+  color: var(--color-white);
+}
+
+/* Newsletter */
+.footer-newsletter {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 1024px) {
+  .footer-newsletter {
+    grid-column: auto;
+  }
+}
+
+.footer-newsletter-text {
+  font-size: var(--text-sm);
+  color: var(--color-gray-300);
+  margin-bottom: var(--spacing-4);
+}
+
+.footer-newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+@media (min-width: 640px) {
+  .footer-newsletter-form {
+    flex-direction: row;
+  }
+}
+
+.footer-input-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.footer-input-icon {
+  position: absolute;
+  left: var(--spacing-3);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-gray-400);
+}
+
+.footer-input {
+  width: 100%;
+  padding: var(--spacing-3) var(--spacing-3) var(--spacing-3) var(--spacing-10);
+  font-size: var(--text-sm);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-md);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--color-white);
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+.footer-input::placeholder {
+  color: var(--color-gray-400);
+}
+
+.footer-input:focus {
+  border-color: var(--color-gold);
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Bottom */
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-2);
+  margin-top: var(--spacing-12);
+  padding-top: var(--spacing-8);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.footer-copyright {
+  font-size: var(--text-sm);
+  color: var(--color-gray-400);
+}
+
+.footer-tagline {
+  font-size: var(--text-sm);
+  font-style: italic;
+  color: var(--color-gold);
+}

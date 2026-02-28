@@ -1,0 +1,193 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.sidebar-section {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-5);
+  box-shadow: var(--shadow-sm);
+}
+
+.sidebar-title {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-navy);
+  margin-bottom: var(--spacing-4);
+  padding-bottom: var(--spacing-3);
+  border-bottom: 2px solid var(--color-gold);
+}
+
+/* Writers */
+.writers-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.writer-card {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  padding: var(--spacing-2);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  transition: background-color var(--transition-fast);
+}
+
+.writer-card:hover {
+  background-color: var(--color-gray-50);
+}
+
+.writer-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.writer-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.writer-name {
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--color-gray-900);
+}
+
+.writer-bio {
+  font-size: var(--text-xs);
+  color: var(--color-gray-500);
+}
+
+/* Tags */
+.tags-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+}
+
+.tag-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  padding: var(--spacing-1) var(--spacing-3);
+  font-size: var(--text-sm);
+  color: var(--color-navy);
+  background-color: var(--color-gray-100);
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.tag-item:hover {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+.tag-count {
+  font-size: var(--text-xs);
+  color: var(--color-gray-400);
+}
+
+.tag-item:hover .tag-count {
+  color: var(--color-gold);
+}
+
+/* Newsletter */
+.newsletter-box {
+  background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-light) 100%);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.newsletter-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto var(--spacing-4);
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+  border-radius: var(--radius-full);
+}
+
+.newsletter-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  margin-bottom: var(--spacing-2);
+}
+
+.newsletter-text {
+  font-size: var(--text-sm);
+  color: var(--color-gray-300);
+  margin-bottom: var(--spacing-4);
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.newsletter-form .input {
+  text-align: center;
+}
+
+.newsletter-form .btn {
+  width: 100%;
+}
+
+.newsletter-disclaimer {
+  font-size: var(--text-xs);
+  color: var(--color-gray-400);
+  margin-top: var(--spacing-3);
+}
+
+/* Ad Box */
+.ad-box {
+  background-color: var(--color-gray-50);
+  border: 1px dashed var(--color-gray-300);
+}
+
+.ad-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 200px;
+  justify-content: center;
+}
+
+.ad-label {
+  font-size: var(--text-xs);
+  color: var(--color-gray-400);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: var(--spacing-4);
+}
+
+.ad-content {
+  text-align: center;
+}
+
+.ad-content p {
+  color: var(--color-gray-500);
+  margin-bottom: var(--spacing-2);
+}
+
+.ad-link {
+  font-size: var(--text-sm);
+  color: var(--color-navy);
+  text-decoration: underline;
+}
